@@ -6,10 +6,10 @@ This project contains an interactive web application for counting 1 to 10 using 
 ## Files
 - index.html -> HTML page to display the counter
 - style.css -> css file to import tailwind
-- buttonMin.jsx -> jsx file to create minus button
-- buttonPlus.jsx -> jsx file to create plus button
-- number.jsx -> jsx file to get the current value of the counter
-- main.jsx -> jsx file to set the main logic and the display of the counter
+- Button.jsx -> jsx file to create counter button
+- DisplayNumber.jsx -> jsx file to get the current value of the counter
+- App.jsx -> to set the logic and the display of the counter
+- main.jsx -> jsx file to render the app
 
 ## Features
 - Counting up and down from 0 to 10
@@ -24,10 +24,9 @@ This project contains an interactive web application for counting 1 to 10 using 
 
 ## Technology
 - HTML5
-- CSS
 - Tailwind
 - ReactJS
 
 ## Screenshot
 - Display screenshot
-![Screenshot](./src/assets/img/Capture.JPG)
+![Screenshot](./src/assets/Capture.JPG)
